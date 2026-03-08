@@ -1,0 +1,16 @@
+{
+  "name": "Sierpinski\u0027s triangles",
+  "axiom": "F-G-G",
+  "rules": {
+    "F": "F-G+F+G-F",
+    "G": "GG"
+  },
+  "colors": {
+    "F": "BLUE",
+    "G": "WHITE"
+  },
+  "stepLength": 6.0,
+  "angleIncrement": 120.0,
+  "iterations": 5,
+  "allLetterForward": true
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Christmas Tree",
+  "axiom": "W+N--G+W--WHK--WHM",
+  "rules": {
+    "A": "B",
+    "B": "BFZ",
+    "C": "FZ-A+",
+    "F": "FZ",
+    "W": "WH",
+    "G": "F",
+    "K": "++L--WHHK--WHHM--L--",
+    "M": "",
+    "N": "C"
+  },
+  "colors": {
+    "B": "RED",
+    "F": "RED",
+    "G": "RED",
+    "W": "GREEN",
+    "H": "GREEN",
+    "Z": "RED",
+    "K": "GREEN",
+    "L": "YELLOW",
+    "M": "GREEN"
+  },
+  "stepLength": 6.0,
+  "angleIncrement": 60.0,
+  "iterations": 5,
+  "allLetterForward": true
+}

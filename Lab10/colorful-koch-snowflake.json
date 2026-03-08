@@ -1,0 +1,16 @@
+{
+  "name": "Koch\u0027s snowflake",
+  "axiom": "F++G++F",
+  "rules": {
+    "F": "F-G++G-F",
+    "G": "G-F++F-G"
+  },
+  "colors": {
+    "F": "CYAN",
+    "G": "BLUE"
+  },
+  "stepLength": 6.0,
+  "angleIncrement": 60.0,
+  "iterations": 4,
+  "allLetterForward": true
+}

@@ -1,0 +1,16 @@
+{
+  "name": "A Bush",
+  "axiom": "X",
+  "rules": {
+    "F": "FF",
+    "X": "F[+X]F[-X]+X"
+  },
+  "colors": {
+    "F": "GREEN",
+    "X": "RED"
+  },
+  "stepLength": 6.0,
+  "angleIncrement": 20.0,
+  "iterations": 8,
+  "allLetterForward": true
+}

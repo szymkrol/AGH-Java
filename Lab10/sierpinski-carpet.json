@@ -1,0 +1,14 @@
+{
+  "name": "Sierpinski\u0027s carpet",
+  "axiom": "F",
+  "rules": {
+    "F": "FFF[+FFF+FFF+FFF]"
+  },
+  "colors": {
+    "F": "WHITE"
+  },
+  "stepLength": 6.0,
+  "angleIncrement": 90.0,
+  "iterations": 5,
+  "allLetterForward": true
+}
